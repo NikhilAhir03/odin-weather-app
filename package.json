@@ -1,0 +1,19 @@
+{
+  "name": "odin-weather-app",
+  "version": "1.0.0",
+  "description": "A weather forecast app using the Visual Crossing API for The Odin Project",
+  "private": true,
+  "scripts": {
+    "build": "webpack --mode production",
+    "dev": "webpack serve --mode development"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "css-loader": "^7.1.5",
+    "html-webpack-plugin": "^5.6.8",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.2.1"
+  }
+}

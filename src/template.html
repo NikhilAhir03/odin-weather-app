@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+  </head>
+  <body class="theme-cloudy">
+    <main class="app">
+      <h1>Weather</h1>
+
+      <form id="search-form" class="search-form">
+        <input type="search" name="location" placeholder="Search for a city" aria-label="City or place" required>
+        <button type="submit">Search</button>
+      </form>
+
+      <div class="unit-toggle" role="group" aria-label="Temperature unit">
+        <button type="button" data-unit="C" class="active">°C</button>
+        <button type="button" data-unit="F">°F</button>
+      </div>
+
+      <div id="loading" class="loading" hidden>
+        <span class="spinner"></span>
+        Loading weather...
+      </div>
+      <p id="error" class="error" hidden></p>
+
+      <section id="weather" class="weather" hidden></section>
+
+      <footer>
+        Weather data by <a href="https://www.visualcrossing.com/">Visual Crossing</a>
+      </footer>
+    </main>
+  </body>
+</html>
